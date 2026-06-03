@@ -1,14 +1,105 @@
-2026-05-19 08:58:31 INFO  BaseClass:28 - navigate to car loan calculator
-2026-05-19 08:58:31 INFO  BaseClass:34 - Entering amount,rate,time
-2026-05-19 08:58:32 INFO  BaseClass:40 - getting emi value
-2026-05-19 08:58:32 INFO  BaseClass:48 - Entering car loan emi data into excel file 
-2026-05-19 08:59:18 INFO  BaseClass:28 - navigate to Home loan calculator
-2026-05-19 08:59:18 INFO  BaseClass:34 - Entering amount,rate,time
-2026-05-19 08:59:19 INFO  BaseClass:40 - getting emi value
-2026-05-19 09:24:57 INFO  BaseClass:28 - navigate to car loan calculator
-2026-05-19 09:24:58 INFO  BaseClass:34 - Entering amount,rate,time
-2026-05-19 09:24:58 INFO  BaseClass:40 - getting emi value
-2026-05-19 09:24:58 INFO  BaseClass:48 - Entering car loan emi data into excel file 
-2026-05-19 09:25:41 INFO  BaseClass:28 - navigate to Home loan calculator
-2026-05-19 09:25:41 INFO  BaseClass:34 - Entering amount,rate,time
-2026-05-19 09:25:42 INFO  BaseClass:40 - getting emi value
+2026-05-20 10:42:58 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 10:42:58 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 10:42:59 INFO  BaseClass:40 - getting emi value
+2026-05-20 10:42:59 INFO  BaseClass:48 - Entering car loan emi data into excel file 
+2026-05-20 10:43:41 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 10:43:41 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 10:43:42 INFO  BaseClass:40 - getting emi value
+2026-05-20 10:47:47 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 10:47:47 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 10:47:48 INFO  BaseClass:40 - getting emi value
+2026-05-20 10:47:48 INFO  BaseClass:48 - Entering car loan emi data into excel file 
+2026-05-20 10:48:31 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 10:48:31 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 10:48:32 INFO  BaseClass:40 - getting emi value
+2026-05-20 11:07:07 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 11:07:08 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 11:07:08 INFO  BaseClass:40 - getting emi value
+2026-05-20 11:07:09 INFO  BaseClass:48 - Entering car loan emi data into excel file 
+2026-05-20 11:07:53 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 11:07:53 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 11:07:54 INFO  BaseClass:40 - getting emi value
+2026-05-20 11:11:40 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 11:11:40 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 11:11:41 INFO  BaseClass:40 - getting emi value
+2026-05-20 11:11:41 INFO  BaseClass:48 - Entering car loan emi data into excel file 
+2026-05-20 11:12:24 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 11:12:24 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 11:12:25 INFO  BaseClass:40 - getting emi value
+2026-05-20 11:14:29 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 11:14:29 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 11:14:30 INFO  BaseClass:40 - getting emi value
+2026-05-20 11:14:30 INFO  BaseClass:48 - Entering car loan emi data into excel file 
+2026-05-20 11:15:13 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 11:15:14 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 11:15:14 INFO  BaseClass:40 - getting emi value
+2026-05-20 15:38:45 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 15:38:45 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 15:38:46 INFO  BaseClass:40 - getting emi value
+2026-05-20 15:38:47 INFO  BaseClass:48 - Entering car loan emi data into excel file 
+2026-05-20 15:39:30 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 15:39:30 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 15:39:31 INFO  BaseClass:40 - getting emi value
+2026-05-20 16:04:30 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 16:04:30 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 16:04:31 INFO  BaseClass:40 - getting emi value
+2026-05-20 16:04:31 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-20 16:05:12 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 16:05:12 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 16:05:13 INFO  BaseClass:40 - getting emi value
+2026-05-20 17:24:54 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-20 17:24:54 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 17:24:55 INFO  BaseClass:40 - getting emi value
+2026-05-20 17:24:55 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-20 17:25:34 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-20 17:25:34 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-20 17:25:35 INFO  BaseClass:40 - getting emi value
+2026-05-21 09:31:58 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 09:31:58 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 09:31:59 INFO  BaseClass:40 - getting emi value
+2026-05-21 09:31:59 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 09:32:47 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 09:32:47 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 09:32:48 INFO  BaseClass:40 - getting emi value
+2026-05-21 09:57:14 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 09:57:14 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 09:57:15 INFO  BaseClass:40 - getting emi value
+2026-05-21 09:57:15 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 09:58:41 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 09:58:41 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 09:58:42 INFO  BaseClass:40 - getting emi value
+2026-05-21 10:04:41 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 10:04:41 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 10:04:43 INFO  BaseClass:40 - getting emi value
+2026-05-21 10:04:43 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 10:05:34 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 10:05:35 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 10:05:36 INFO  BaseClass:40 - getting emi value
+2026-05-21 13:30:42 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 13:30:42 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 13:30:43 INFO  BaseClass:40 - getting emi value
+2026-05-21 13:30:44 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 13:31:40 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 13:31:40 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 13:31:41 INFO  BaseClass:40 - getting emi value
+2026-05-21 14:57:40 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 14:57:40 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 14:57:41 INFO  BaseClass:40 - getting emi value
+2026-05-21 14:57:42 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 14:58:28 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 14:58:28 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 14:58:29 INFO  BaseClass:40 - getting emi value
+2026-05-21 15:26:40 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 15:26:40 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 15:26:42 INFO  BaseClass:40 - getting emi value
+2026-05-21 15:26:42 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 15:27:27 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 15:27:27 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 15:27:29 INFO  BaseClass:40 - getting emi value
+2026-05-21 15:32:11 INFO  BaseClass:28 - navigate to car loan calculator
+2026-05-21 15:32:11 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 15:32:12 INFO  BaseClass:40 - getting emi value
+2026-05-21 15:32:12 INFO  BaseClass:56 - Entering car loan emi data into excel file 
+2026-05-21 15:33:01 INFO  BaseClass:28 - navigate to Home loan calculator
+2026-05-21 15:33:01 INFO  BaseClass:34 - Entering amount,rate,time
+2026-05-21 15:33:02 INFO  BaseClass:40 - getting emi value
